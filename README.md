@@ -16,7 +16,7 @@ fvm flutter run --flavor dev -t lib/main_dev.dart --dart-define-from-file=env/de
 
 작업 전에 아래 문서를 확인해주세요.
 
-공통 규칙은 공통 문서 저장소 [liaison-docs](https://github.com/502-lab/liaison-docs)에 있습니다(이 저장소의 `docs/common/`). AI 도구는 `AGENTS.md`·`CLAUDE.md`를 통해 자동으로 읽습니다.
+공통 규칙은 공통 문서 저장소 [liaison-docs](https://github.com/liaison-team/liaison-docs)에 있습니다(이 저장소의 `docs/common/`). AI 도구는 `AGENTS.md`·`CLAUDE.md`를 통해 자동으로 읽습니다.
 
 - [AI 작업 규칙](docs/common/AI_RULES.md)
 - [용어집](docs/common/GLOSSARY.md)
